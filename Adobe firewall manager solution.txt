@@ -1,0 +1,4 @@
+Step-1: Download Bat file form Gitub
+Step-2: Run with Adminstrator form Download file
+Step-3: Now select 1
+Step-4: Now Select 7
